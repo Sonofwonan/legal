@@ -1,6 +1,8 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Harlow & Vance LLP — Corporate & Commercial Legal Counsel",
+  "description": "Corporate and commercial legal consultation platform featuring an editorial practice area guide, partner directory, interactive consultation scheduler, structured case intake, and client portal.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
